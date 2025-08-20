@@ -1,0 +1,143 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #0d0d0d;
+    color: #fff;
+  }
+  
+  header {
+    background: #111;
+    padding: 15px;
+    text-align: center;
+  }
+  
+  header h1 {
+    margin: 0;
+    color: #ff4444;
+    font-size: 2rem;
+  }
+  
+  nav ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 10px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+  }
+  
+  nav a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+  }
+  
+  nav a:hover {
+    color: #ff4444;
+  }
+  
+  .banner {
+    text-align: center;
+    padding: 50px;
+    background: url('https://picsum.photos/1200/400?random=10') no-repeat center/cover;
+    color: white;
+    animation: fadeIn 2s ease-in-out;
+  }
+  
+  .banner h2 {
+    font-size: 2.5rem;
+    text-shadow: 2px 2px 8px black;
+  }
+  
+  .banner button {
+    margin-top: 15px;
+    padding: 10px 20px;
+    border: none;
+    background: #ff4444;
+    color: white;
+    font-size: 1rem;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: transform 0.3s;
+  }
+  
+  .banner button:hover {
+    transform: scale(1.1);
+  }
+  
+  section {
+    padding: 40px;
+    text-align: center;
+  }
+  
+  .cards {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+  
+  .card {
+    background: #1a1a1a;
+    border-radius: 12px;
+    padding: 15px;
+    width: 300px;
+    transition: transform 0.3s;
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.5);
+  }
+  
+  .card img {
+    width: 100%;
+    border-radius: 8px;
+  }
+  
+  .card:hover {
+    transform: translateY(-10px) scale(1.05);
+  }
+  
+  footer {
+    background: #111;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+  }
+  
+  @keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+ /* Formulário de contato */
+.formulario {
+    max-width: 500px;
+    margin: 20px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+  
+  .formulario input,
+  .formulario textarea {
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+    font-size: 1rem;
+  }
+  
+  .formulario button {
+    padding: 12px;
+    background: #ff4444;
+    color: white;
+    font-size: 1rem;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: transform 0.3s;
+  }
+  
+  .formulario button:hover {
+    transform: scale(1.05);
+    background: #e63b3b;
+  }
+   
